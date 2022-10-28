@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/kmApTYI.png)
 
-[========]
+
 
 Dinosaur Planet was announced in 1999 and would eventually become what we now know as Star Fox Adventures. Before the move to the GameCube, the game was significantly more ambitious. Six SpellStones were to be collected, alongside eight Krazoa Spirits. Additionally, there were two more factions meant to push the narrative; the unscrupulous Quan Ata Lachu and the draconic race of Kamerians. A vast majority of the original content ended up being cut, repurposed into less substantial elements, or falling victim to classic television tropes that haven't aged particularly well.
 
