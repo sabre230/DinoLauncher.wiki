@@ -1,8 +1,6 @@
 # About Dinosaur Planet
 
-![](https://i.imgur.com/kmApTYI.png)
-
-
+![](https://static.wikia.nocookie.net/starfox/images/1/1f/Dinosaur_planet_wallpaper.jpg)
 
 Dinosaur Planet was announced in 1999 and would eventually become what we now know as Star Fox Adventures. Before the move to the GameCube, the game was significantly more ambitious. Six SpellStones were to be collected, alongside eight Krazoa Spirits. Additionally, there were two more factions meant to push the narrative; the unscrupulous Quan Ata Lachu and the draconic race of Kamerians. A vast majority of the original content ended up being cut, repurposed into less substantial elements, or falling victim to classic television tropes that haven't aged particularly well.
 
@@ -10,6 +8,9 @@ Flash forward to February 2021 where [Forest of Illusion](https://twitter.com/fo
 
 
 # About DinoLauncher
+
+![](https://i.imgur.com/kmApTYI.png)
+
 A small but dedicated community on Discord has since been creating tools and updates for Dinosaur Planet in the hopes to expose all of the unused contents and provide an experience closer to what the developers had originally intended. These updates are typically in the form of BIN replacements, hex edits, and xdelta patches. While these methods are nothing new for some, for the general majority of people this can be overwhelming and not worth the trouble.
 
 Enter DinoLauncher. The intent here is to make these updates easy to install and experience, removing the most common barrier to entry: ROM hacking. In its infancy, this application is still quite simple, however I have a wish in my heart that one day it will become more robust with unique features to experience the game in more ways than ever.
