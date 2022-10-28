@@ -1,0 +1,8 @@
+## Wishlist of Features
+
+- Visible patch notes
+  - View patch notes of previous versions
+- "Canary" branch to allow granular updates
+  - This will require some research into the best way to handle the ROM data for these kinds of updates
+- Completely 100% optional sounds and music for the launcher to set the mood
+- Cleaner interface with less room for user error
