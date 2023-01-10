@@ -7,3 +7,4 @@
 - Completely 100% optional sounds and music for the launcher to set the mood
 - Cleaner interface with less room for user error
 - User GitHub token to help prevent rate limiting
+- Ability to roll back to a previous version
