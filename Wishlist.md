@@ -9,3 +9,4 @@
 - User GitHub token to help prevent rate limiting
 - Ability to roll back to a previous version
 - Add Steam Deck-specific checks to behave closer to a native application
+- Put social media links in the launcher (discord, twitter, etc)
