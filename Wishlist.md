@@ -8,3 +8,4 @@
 - Cleaner interface with less room for user error
 - User GitHub token to help prevent rate limiting
 - Ability to roll back to a previous version
+- Add Steam Deck-specific checks to behave closer to a native application
