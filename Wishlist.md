@@ -16,3 +16,4 @@
   - Red water, HQ models, etc.
   - Will require reading four bytes from BLOCKS.TAB at 0x000A4A1C, then adding 000A4AA0 to it
   - There's the possibility of a simpler solution, as well...
+- Look into MudBlazor for potential front-end upgrade
